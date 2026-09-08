@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Hobby - Anime</title>
+</head>
+
+<body>
+
+  <h1>My Favorite Hobby: Anime</h1>
+
+  <p>
+    I enjoy watching and discusing anime. I enjoy anime because there are many types, but my favorites are action and fantasy.
+  </p>
+
+  <h2>How did I get introduced to anime</h2>
+
+  <p>
+    Well it all started on a bus ride where i was siting next to a friend and he was watching One Piece.(witch is an anime) So iwatched with him till we got to our destination and then asked him what it was so i could watch it on my own. Any way that is how i got into watching anime.
+  </p>
+
+  <img
+src="https://upload.wikimedia.org/wikipedia/en/9/90/One_Piece%2C_Volume_61_Cover_%28Japanese%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+    alt="Anime character"
+    width= "300">
+
+  <h2>Where do I Watch Anime?</h2>
+
+  <p>
+    I usually watch anime on Chrunchyroll. I like to us Chrunchyroll because it has a lot of anime.
+  </p>
+  
+</body>
+</html>
